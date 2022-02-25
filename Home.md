@@ -52,6 +52,7 @@ return เป็นของในตระกร้าที่เหลือ�
 ## ETC
 
 ***
-
+Swagger สามารถเรียกได้ที่ /swagger-ui.html <br>
+สร้างinit data ใช้ command : mvn spring-boot:run -D"spring-boot.run.arguments=--spring.profiles.active"=init 
 
 
